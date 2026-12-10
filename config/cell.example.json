@@ -1,0 +1,32 @@
+{
+  "_comment": "Cell configuration for ur-agent-control. Copy to cell.json (repo root) and edit. Not changeable through the chat tools.",
+  "mounting_note": "Describe the mounting here, e.g. 'floor-mounted on table' or 'wall-mounted, tilt 90 deg, base rotation 45 deg'. Check Installation > General > Mounting on the pendant.",
+  "limits": {
+    "max_translation_mm": 100,
+    "max_rotation_deg": 30,
+    "max_speed_mm_s": 50,
+    "default_speed_mm_s": 20,
+    "accel_mm_s2": 200,
+    "joint_speed_deg_s": 15,
+    "max_joint_change_deg": 90,
+    "contact_stop_N": 40,
+    "plan_valid_s": 180,
+    "start_tolerance_mm": 1.0,
+    "start_tolerance_deg": 0.5
+  },
+  "workspace_base_mm": {
+    "_comment": "Allowed TCP box in the robot base frame [min, max] in mm. null = not checked.",
+    "x": [null, null],
+    "y": [null, null],
+    "z": [null, null]
+  },
+  "floor": {
+    "_comment": "Ground plane. TCP height along 'up' (unit vector, base frame) must stay >= ground_mm + min_clearance_mm. Set with scripts/calibrate_floor.py. ground_mm null = disabled.",
+    "up": null,
+    "ground_mm": null,
+    "min_clearance_mm": 50
+  },
+  "directions_base": {
+    "_comment": "Words -> unit vectors in the robot base frame. EMPTY until verified on site (see README: 'Calibrating directions'). Example for a floor/table mount: \"up\": [0, 0, 1], \"down\": [0, 0, -1]."
+  }
+}

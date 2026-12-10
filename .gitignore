@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+*.egg-info
+.venv/
+
+# Site-specific data - never commit
+cell.json
+poses.json
+logs/
+*.bak*
+.pytest_cache/
